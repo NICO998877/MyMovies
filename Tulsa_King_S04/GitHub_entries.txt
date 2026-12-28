@@ -1,0 +1,8 @@
+#EXTINF:2160.200 tvg-name="Tulsa King S04E07 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="7" group-title="Tulsa King",Tulsa King S04E07 (1080p)
+Tulsa_King_S04/Tulsa_King_S04E07.m3u8
+#EXTINF:2077.659 tvg-name="Tulsa King S04E08 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="8" group-title="Tulsa King",Tulsa King S04E08 (1080p)
+Tulsa_King_S04/Tulsa_King_S04E08.m3u8
+#EXTINF:2160.200 tvg-name="Tulsa King S04E09 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="9" group-title="Tulsa King",Tulsa King S04E09 (1080p)
+Tulsa_King_S04/Tulsa_King_S04E09.m3u8
+#EXTINF:2481.270 tvg-name="Tulsa King S04E10 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="10" group-title="Tulsa King",Tulsa King S04E10 (1080p)
+Tulsa_King_S04/Tulsa_King_S04E10.m3u8
