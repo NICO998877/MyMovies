@@ -1,5 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-type="movie" group-title="Movies",tulsa king season 4 episode 3
-https://github.com/NICO998877/MyMovies/releases/download/v1/index-s1080p-v1-a1.3.mp4
-#EXTINF:-1 tvg-type="series" series-name="Tulsa King" group-title="Tulsa King",Tulsa King (1080p)
-https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_IPTV/Tulsa_King_1080p.m3u8
+#EXTINF:2160.200 tvg-name="Tulsa King S04E07 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="7" group-title="Tulsa King",Tulsa King S04E07 (1080p)
+https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_S04/Tulsa_King_S04E07.m3u8
+#EXTINF:2077.659 tvg-name="Tulsa King S04E08 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="8" group-title="Tulsa King",Tulsa King S04E08 (1080p)
+https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_S04/Tulsa_King_S04E08.m3u8
+#EXTINF:2160.200 tvg-name="Tulsa King S04E09 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="9" group-title="Tulsa King",Tulsa King S04E09 (1080p)
+https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_S04/Tulsa_King_S04E09.m3u8
+#EXTINF:2481.270 tvg-name="Tulsa King S04E10 (1080p)" tvg-type="series" series-name="Tulsa King" season="4" episode="10" group-title="Tulsa King",Tulsa King S04E10 (1080p)
+https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_S04/Tulsa_King_S04E10.m3u8
