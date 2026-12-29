@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="tulsa-king-s04" tvg-name="Tulsa King - Season 4" tvg-logo="https://image.tmdb.org/t/p/original/aqvDey0veLcY7XkoDWGFOqRAD3I.jpg" group-title="Tulsa King - Season 4",Tulsa King - Season 4
+#EXTINF:-1 tvg-id="tulsa-king-s04" tvg-name="Tulsa King - Season 4" tvg-type="series" series-name="Tulsa King" season="4" tvg-logo="https://image.tmdb.org/t/p/original/aqvDey0veLcY7XkoDWGFOqRAD3I.jpg" group-title="Tulsa King - Season 4",Tulsa King - Season 4
 https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_S04/Tulsa_King_S04E07.m3u8
 #EXTINF:2160.200 tvg-name="Tulsa King S04E07 (1080p)" tvg-logo="https://image.tmdb.org/t/p/original/fr282E5kge3NaTvbg793Q84xs42.jpg" tvg-type="series" series-name="Tulsa King" season="4" episode="7" group-title="Tulsa King - Season 4",Tulsa King S04E07 (1080p)
 https://raw.githubusercontent.com/NICO998877/MyMovies/main/Tulsa_King_S04/Tulsa_King_S04E07.m3u8
